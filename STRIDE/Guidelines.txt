@@ -1,0 +1,19 @@
+## 🛠️ Installation
+
+
+````
+
+### 2️⃣ Install Requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3️⃣ Run the App
+
+```bash
+streamlit run app.py --server.port 8501
+```
+
+---
+

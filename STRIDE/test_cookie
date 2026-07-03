@@ -1,0 +1,18 @@
+import streamlit as st
+import extra_streamlit_components as stx
+from datetime import datetime, timedelta
+
+st.title("Cookie Test")
+
+cm = stx.CookieManager()
+
+if st.button("Save Cookie"):
+    cm.set(
+        "hello",
+        "world",
+        expires_at=datetime.now() + timedelta(days=1),
+    )
+    st.success("Saved")
+
+st.write("Cookie:", cm.get("hello"))
+st.write("All:", cm.get_all())

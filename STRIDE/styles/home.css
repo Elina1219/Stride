@@ -1,0 +1,107 @@
+/* ===========================================
+        GLOBAL
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#0F172A;
+}
+
+.main .block-container{
+    padding:0;
+    max-width:100%;
+}
+
+header,
+footer,
+#MainMenu{
+    visibility:hidden;
+}
+
+/* ===========================================
+        HERO
+=========================================== */
+
+.hero{
+
+    width:100%;
+
+    min-height:40vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0F172A,
+        #111827,
+        #1E3A8A
+    );
+
+    text-align: center;
+    padding: 60px 20px 30px 20px;
+
+}
+
+
+
+.hero-title {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+h6.hero-subtitle {
+    font-size: 18px;
+    color: gray;
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+/* BADGES */
+p.hero-badges {
+    margin-top: 25px;
+}
+
+.badge {
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: white;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.badge.analytics {
+    background: #1f6feb;
+}
+
+.badge.goals {
+    background: #238636;
+}
+
+/* CARDS */
+.card {
+    padding: 20px;
+    border-radius: 12px;
+    background: #111827;
+    text-align: center;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 40px;
+    color: white;
+}
+
+.cta p {
+    color: gray;
+}

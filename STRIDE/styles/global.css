@@ -1,0 +1,43 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Segoe UI",sans-serif;
+}
+
+/* Hide Streamlit UI */
+
+#MainMenu{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+.main .block-container{
+
+    padding-top:0rem;
+
+    padding-left:0rem;
+
+    padding-right:0rem;
+
+    max-width:100%;
+
+}

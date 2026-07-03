@@ -1,0 +1,81 @@
+/* HERO ANIMATION */
+.analytics-hero {
+    text-align: center;
+    padding: 20px;
+}
+
+.glow-text {
+    font-size: 40px;
+    color: #00c6ff;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00c6ff; }
+    to { text-shadow: 0 0 25px #0072ff; }
+}
+
+.fade-in {
+    animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* METRIC CARDS */
+.metric-card {
+    background: linear-gradient(135deg, #1f1f2e, #2c2c3e);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.metric-card:hover {
+    transform: scale(1.05);
+}
+
+/* bounce animation */
+.bounce {
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* delays */
+.delay1 { animation-delay: 0.2s; }
+.delay2 { animation-delay: 0.4s; }
+.delay3 { animation-delay: 0.6s; }
+
+/* INSIGHT BOX */
+.insight-box {
+    background: #111827;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+}
+
+/* CHART BOX */
+.chart-box {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+}
+
+/* float animation */
+.float {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
